@@ -201,7 +201,7 @@ const CONTRIBUTION: StatTableData = {
           metrics: [
             ["", "The people my work is finally for, holding first claim on what I build", false],
             ["Family (blood)", "The best families inherit the time before the money", true],
-            ["Children", "None", true, "The claim that does not exist yet — the map holds the slot.", undefined, true],
+            ["Children", "None of my own", true, "The claim that does not exist yet — the map holds the slot.", undefined, true],
             ["Mother", "Rizél Delano", true, "The first claim runs upstream: the warm-hand inheritance — time and experiences given while they can still be shared. The proxy travels with the claim: advocacy granted in advance, held for the person who once held mine.", undefined, true],
           ],
         },

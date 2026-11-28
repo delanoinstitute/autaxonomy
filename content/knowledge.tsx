@@ -262,7 +262,7 @@ export const SKILLS: StatTableData = {
           metrics: [
             ["", "I turn experts into methods and briefs into productions", false],
             ["Profiling", "Identifying the primary algorithm unique to a living expert or printed body of knowledge, and codifying it into a program others can follow and teach", true],
-            ["Management", "Planning, recruiting, coordinating, and reporting on large-scale education productions, research experiments, and lifestyle interventions", true],
+            ["Management", "Planning, recruiting, coordinating contractors and vendors, and reporting on large-scale education productions, research experiments, and live-in lifestyle interventions", true],
           ],
         },
       ],
@@ -292,7 +292,7 @@ export const WORKS: StatTableData = {
         {
           category: "Employment (full-time employee)",
           metrics: [
-            ["", "I master any role, then outgrow it and move up or out", false],
+            ["", "I learn a role fast, raise its standard, and take on more as trust grows (a year on Mindvalley’s payroll became a partnership with its founder)", false],
             [
               "English tutor",
               [
@@ -326,7 +326,7 @@ export const WORKS: StatTableData = {
         {
           category: "Partnerships (full-time co-operator)",
           metrics: [
-            ["", "I build ventures alongside partners I trust, and move on when (outgrown) visions diverge", false],
+            ["", "I build ventures alongside partners I trust, and part on good terms when visions diverge", false],
             [
               "Fitness studio",
               [
@@ -365,7 +365,7 @@ export const WORKS: StatTableData = {
         {
           category: "Self-employment (independent operator)",
           metrics: [
-            ["", "I help build brands and take contracts where demand runs high, and move on when it runs out", false],
+            ["", "I help build brands and take contracts where demand runs high, one commitment at a time", false],
             [
               "Marketing agency",
               [

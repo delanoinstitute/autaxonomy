@@ -223,7 +223,7 @@ export const INFOBOX: InfoboxGroup[] = [
       },
       {
         label: "Residency",
-        values: [{ text: "United States (since 2026)" }],
+        values: [{ text: "United States (since 2026)" }, { text: "Authorized to work" }],
       },
     ],
   },
@@ -278,12 +278,12 @@ export const INFOBOX: InfoboxGroup[] = [
       {
         label: "Wealth",
         labelHref: "/wealth",
-        values: [{ text: "Debt-free, top-tier credit" }],
+        values: [{ text: "Firm of one, building US credit" }],
       },
       {
         label: "Network",
         labelHref: "/network",
-        values: [{ text: "Single, no children" }],
+        values: [{ text: "Single, no children of my own" }],
       },
     ],
   },

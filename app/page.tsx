@@ -156,9 +156,9 @@ const LORENZO: StatTableData = {
             [
               "Position",
               [
-                "I’m choosing my next long-term work chapter in the US (employment to equity): the one ",
+                "I’m looking for one long-term ",
                 <WikiLink key="pt" href="#contact">commitment</WikiLink>,
-                " where my leverage creates the largest impact",
+                " in New York (employment to equity): a principal, a family, or a company I can serve fully",
               ],
               true,
             ],
@@ -186,7 +186,7 @@ const LORENZO: StatTableData = {
             [
               "Location",
               [
-                "I’m moving to New York City, graded on my environmental scorecard (see ",
+                "I live in New York City, graded on my environmental scorecard (see ",
                 <WikiLink key="sp" href="/lifestyle#space">Space</WikiLink>,
                 ")",
               ],
