@@ -209,7 +209,7 @@ const ENGAGEMENT: StatTableData = {
             ["References", "Available on request", true],
             ["Clearance", "Authorized to work in the US and ready for a background check", true],
             ["Safety", "CPR and AED certified by the American Heart Association (valid to November 2028)", true],
-            ["Driving", "New York driver’s license in progress", true],
+            ["Driving", "New York driver’s license in progress; BMW Driver Training in defensive driving (passed 2007) and in collision avoidance and skid control (attended 2007)", true],
             ["Languages", "English, Afrikaans, and Mandarin Chinese", true],
             ["Habits", "Non-smoker and teetotaler: I do not drink alcohol", true],
             ["Status", "Unmarried, with no children of my own", true],
