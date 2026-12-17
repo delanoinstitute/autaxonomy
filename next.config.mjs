@@ -15,6 +15,11 @@ const nextConfig = {
       },
     ];
   },
+  async rewrites() {
+    // Work sample: one static page, built in the Artifacts repo and copied here.
+    // Unlisted like /family: not in the nav or sitemap, and marked noindex.
+    return [{ source: "/lesson-workflow", destination: "/lesson-workflow/index.html" }];
+  },
   async redirects() {
     // Preserve old URLs after the navigation restructure.
     return [
