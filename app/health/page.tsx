@@ -98,7 +98,7 @@ const STRUCTURAL_INTEGRITY: StatTableData = {
           category: "Muscle mass (force reserve)",
           metrics: [
             ["", "I carry more muscle than 4 in 5 men my age", false],
-            ["ALMI", "9.4 kg/m² (>85th percentile)", true, "Appendicular lean mass index — arm and leg muscle relative to height. The strongest body-composition marker; low defines sarcopenia. ≥8.0 kg/m² is optimal for men."],
+            ["ALMI", "9.4 kg/m² (~81st percentile)", true, "Appendicular lean mass index — arm and leg muscle relative to height. The strongest body-composition marker; low defines sarcopenia. ≥8.5 kg/m² is optimal for men."],
             ["Height squared", "3.09 m²", true, undefined, undefined, true],
             ["Appendicular lean mass", "29.1 kg", true, undefined, undefined, true],
           ],
@@ -453,6 +453,16 @@ const HEALTH_EVIDENCE: ReferenceSection[] = [
         ),
         url: "https://pubmed.ncbi.nlm.nih.gov/30312372/",
         urlLabel: "PubMed",
+      },
+      {
+        id: "almi-norms",
+        cite: (
+          <>
+            <strong>ALMI percentiles</strong>: Ofenheimer, A., et al. (2020). Reference values of body composition parameters and visceral adipose tissue (VAT) by DXA in adults aged 18–81 years: results from the LEAD cohort. <em>European Journal of Clinical Nutrition</em>, 74(8).
+          </>
+        ),
+        url: "https://europepmc.org/article/PMC/PMC7402993",
+        urlLabel: "Europe PMC",
       },
       {
         id: "vat",
