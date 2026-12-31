@@ -192,6 +192,10 @@ export const INFOBOX: InfoboxGroup[] = [
       {
         // Trade > subject > medium — the industries he serves, in the
         // site's plain vocabulary (no GICS; it shelves securities).
+        label: "Employer",
+        values: [{ text: "Life Time (PTL 2, One Wall)" }],
+      },
+      {
         label: "Industry",
         values: [{ text: "Education, health, and tech" }],
       },
@@ -223,7 +227,7 @@ export const INFOBOX: InfoboxGroup[] = [
       },
       {
         label: "Residency",
-        values: [{ text: "United States (since 2026)" }, { text: "Authorized to work" }],
+        values: [{ text: "United States (since 2026)" }],
       },
     ],
   },

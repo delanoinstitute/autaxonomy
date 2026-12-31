@@ -61,7 +61,7 @@ const SECURITY: StatTableData = {
             ["", "Income bought with my hours: the assets it leverages do not scale", false],
             ["Service", "Hourly rate ($500); leverages time", true, "Time exchanged directly for money. The rate is the single lever: it prices every engagement, whether billed as professional fees, salary, or wage."],
             ["Professional", "Consulting and design engagements", true, undefined, undefined, true],
-            ["Salary", "Employment — none held", true, undefined, undefined, true],
+            ["Salary", "Employment — personal training (Life Time)", true, undefined, undefined, true],
             ["Wage", "Hourly work — none held", true, undefined, undefined, true],
             ["Prizes", "Performance awards", true, undefined, undefined, true],
             ["Product", "Sales margin (higher is better); leverages materials and technology", true, "Things sold rather than hours billed; margin is the fraction of each sale kept after its costs."],

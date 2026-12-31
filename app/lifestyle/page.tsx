@@ -94,7 +94,7 @@ const ACTIVITY: StatTableData = {
           metrics: [
             ["", "Wealth depends on serving people directly and coordinating resources at a distance", false],
             ["Serve (2 hrs)", [
-              "Whether as employee, contractor, or coach, I give client-facing work 10 hours a week when my hours are my own and the full working day when I hold a post, delivering the ",
+              "Whether as employee, contractor, or coach, I give client-facing work 10 hours a week when my hours are my own and the full working day while I hold a post, as I do now, delivering the ",
               <WikiLink key="tec" href="/knowledge#skills">technical</WikiLink>,
               ", ",
               <WikiLink key="ped" href="/knowledge#skills">pedagogical</WikiLink>,

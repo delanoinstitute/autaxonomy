@@ -156,9 +156,7 @@ const LORENZO: StatTableData = {
             [
               "Position",
               [
-                "I’m looking for one long-term ",
-                <WikiLink key="pt" href="#contact">commitment</WikiLink>,
-                " in New York (employment to equity): a principal, a family, or a company I can serve fully",
+                "PTL 2 at Life Time One Wall (since January 2027), leading personal training in Lower Manhattan",
               ],
               true,
             ],
@@ -349,7 +347,7 @@ const WEBSITE: StatTableData = {
             [
               "Qualify",
               [
-                "Considering me for a role? Read the infobox quick facts (identity, professional, and psychological), then the ",
+                "Considering a partnership? Read the infobox quick facts (identity, professional, and psychological), then the ",
                 <WikiLink key="kn4" href="/knowledge">Knowledge</WikiLink>,
                 " page",
               ],
@@ -480,7 +478,7 @@ const CONTACT: StatTableData = {
       label: "",
       rows: [
         {
-          category: "Patrons (clients and employers)",
+          category: "Patrons (clients)",
           metrics: [
             ["", "I take one commitment at a time and serve it fully until the problem is solved", false],
             ["Individuals (solo)", "Hire me to transform yourself, your partner, or your family", true],
@@ -488,7 +486,7 @@ const CONTACT: StatTableData = {
             ["Profiling", "I’ll build a taxonomy of your life as profile, portfolio, resume, or AI database", true, undefined, undefined, true],
             ["Coaching", "I’ll run tiny lifestyle, exercise, nutrition, or self-study experiments with you until you’ve reached your goal", true, undefined, undefined, true],
             ["Interventions", "I’ll rearrange your environment and train you in person, for accelerated, guaranteed change", true, undefined, undefined, true],
-            ["Companies (teams)", "Hire me as employee or contractor to transform your employees or users", true],
+            ["Companies (teams)", "Hire me as a contractor to transform your employees or users", true],
             ["Architecture", "I’ll design transformative product, protocol, content, assessment, or software experiences", true, undefined, undefined, true],
             ["Production", "I’ll produce educational content end to end for your staff or users", true, undefined, undefined, true],
             ["Consulting", "I’ll clarify, analyze, and plan your next best product design move", true, undefined, undefined, true],
@@ -704,7 +702,7 @@ export default function AboutPage() {
         Contact <span className="heading-paren">(Offers)</span>
       </h2>
       <p>
-        What I offer: my <strong>published</strong> works (free to use on your own) and my <strong>hired</strong> ventures (one commitment at a time). Together they show how I can serve you. I have published everything, and I take one patron at a time or a build with a partner.
+        What I offer: my <strong>published</strong> works (free to use on your own) and my <strong>hired</strong> ventures (one commitment at a time). Together they show how I can serve you. I have published everything, and I take one patron at a time or a build with a partner, and I’m open to personal inquiries on anything.
       </p>
       <NestedTable {...CONTACT} />
 

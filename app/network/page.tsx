@@ -229,7 +229,7 @@ const CONTRIBUTION: StatTableData = {
           metrics: [
             ["", "The people who turn my output into income, theirs and mine", false],
             ["Patrons (demand)", "The best patrons buy the hours, the outcomes, the products, or the attention", true],
-            ["Employers", "None", true, "The patron at zero distance: one buyer of all the hours.", undefined, true],
+            ["Employers", "Life Time (One Wall)", true, "The patron at zero distance: one buyer of all the hours.", undefined, true],
             ["Clients (referrers)", "Private", true, "The patron at arm’s length: they buy outcomes, and the rate prices the value rather than the time — and the best bring the next client with them.", undefined, true],
             ["Customers", "None", true, "The patron at scale: they buy the product, never the person — the only demand that compounds.", undefined, true],
             ["Sponsors", "None", true, "The patron of the audience: they buy access to attention, not hours or products — demand wearing a marketing budget.", undefined, true],
